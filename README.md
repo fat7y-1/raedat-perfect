@@ -1,80 +1,47 @@
+# Ra'edat Website Redesign (Frontend)
 
-# Ra'edat FrontEnd
+A redesign of the Ra'edat website: cleaner, easier to use, and centred on the Baraha digital community. Admins can edit and reorder the site's content without touching code, and the whole site works in both **Arabic and English**.
 
-## Starting Date: 7/5/2026
-## Completion Date : 14/5/2026
+**Live demo:** [ADD RENDER LINK HERE]
+**Backend repository:** [raedat-perfect-backEnd](https://github.com/fat7y-1/raedat-perfect-backEnd)
 
+---
 
-### By:
-* Rehab Mohammed - [LinkedIn](https://www.linkedin.com/in/reham-mohammed-alfarhan-b790322a4/) | [Github](https://github.com/rehabmohd03-beep)
-* Intisar Hussain - [LinkedIn](https://www.linkedin.com/in/intisar-abdulla67?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BYvGJL%2Bu1RjmH4XayFTfMnw%3D%3D) | [Github](https://github.com/intisarHJM)
-* Fatima BuSharar - [LinkedIn](https://www.linkedin.com/in/fatemabusharar/) | [Github]()
-* Fathy Soliman - [LinkedIn](https://www.linkedin.com/in/fathy-soliman/
-) | [Github](https://github.com/fat7y-1)
+## Features
 
+- **Bilingual site (Arabic / English):** full translation with i18next, including right-to-left layout for Arabic and automatic language detection.
+- **Admin content editor:** signed-in admins can add, edit and delete the text, images and buttons on each page, in both languages.
+- **Drag-and-drop reordering:** admins rearrange page sections by dragging them; the new order is saved to the database.
+- **Contact inbox:** visitors send messages through the Contact Us form; admins can read, mark as read and delete them.
+- **Authentication:** JWT-based sign-in, protected admin pages, password update and admin account creation.
+- **Pages:** Home, About, Activities, Community, Partners, Newsletter, Contact Us.
+- **Smooth UI:** animations with Framer Motion and a responsive layout for mobile and desktop.
 
+## Tech Stack
 
+| Layer | Tools |
+|---|---|
+| Frontend | React, Vite, React Router, Axios |
+| UI | CSS, Framer Motion, @hello-pangea/dnd (drag and drop) |
+| Translation | i18next, react-i18next |
+| Backend | Node.js, Express, MongoDB, Mongoose, JWT, bcrypt (see backend repo) |
 
+## Getting Started
 
+```bash
+git clone https://github.com/fat7y-1/raedat-perfect.git
+cd raedat-perfect
+npm install
+npm run dev
+```
 
+The app expects the backend API to be running. See the [backend repository](https://github.com/fat7y-1/raedat-perfect-backEnd) for setup.
 
-### ***Description***
-#### Ra’edat Website Redesign is a team project that reimagines the Ra’edat website as a cleaner and more user friendly platform while highlighting the Baraha digital community. The project focuses on simplifying the frontend, improving usability, and adding admin customization features for styling and content management. Its purpose is to keep Ra’edat’s identity at the center while turning the website into a stronger gateway for users to join and engage with Baraha.
-***
+## Team
 
+Built in one week (7–14 May 2026) by a team of four, working with feature branches and pull requests.
 
-## 🔗 Backend Repository
-The client-side application for this project can be found here:
-**[Ra'edat Backend Repository](https://github.com/fat7y-1/raedat-perfect-backEnd)**
-
-### ***Technologies Used***
-* Node.js
-* Express.js
-* npm
-* MongoDB with Mongoose ODM
-* JWT , CORS middleware
-* React and Javascript
-
-***
-
-### ***Getting Started***
-
-1. To be declared
-2. ..
-
-
-
-***
-
- **Planned Wireframe Illustration**
-
-   ![Planned Overview]()
-
-
-
-
-
-### ***Screenshots***
-
- **Final Project Design**
-  ![Home page - admin side]()
-
-
-
-   *This screenshots shows the final result of the project design.*
-
-
-***
-
-### ***Future Updates***
-- To be declared
-
-
-
-***
-
-### ***Credits***
-- General Assembly course materials and lessons
-- PrimeReact - UI component library
-
-***
+- **Fathy Soliman:** [LinkedIn](https://www.linkedin.com/in/fathy-soliman/) | [GitHub](https://github.com/fat7y-1)
+- **Rehab Mohammed:** [LinkedIn](https://www.linkedin.com/in/reham-mohammed-alfarhan-b790322a4/) | [GitHub](https://github.com/rehabmohd03-beep)
+- **Intisar Hussain:** [LinkedIn](https://www.linkedin.com/in/intisar-abdulla67) | [GitHub](https://github.com/intisarHJM)
+- **Fatima BuSharar:** [LinkedIn](https://www.linkedin.com/in/fatemabusharar/)
