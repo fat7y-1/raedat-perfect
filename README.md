@@ -2,7 +2,7 @@
 
 A redesign of the Ra'edat website: cleaner, easier to use, and centred on the Baraha digital community. Admins can edit and reorder the site's content without touching code, and the whole site works in both **Arabic and English**.
 
-**Live demo:** [ADD RENDER LINK HERE]
+
 **Backend repository:** [raedat-perfect-backEnd](https://github.com/fat7y-1/raedat-perfect-backEnd)
 
 ---
